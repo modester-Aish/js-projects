@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Now</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">
+                <div class="sun-icon"></div>
+                <span>Weather Now</span>
+            </div>
+        </div>
+
+        <h1 class="title">How's the sky looking today?</h1>
+
+        <div class="search-section">
+            <input type="text" id="city" class="search-input" placeholder="Search for a place...">
+            <button class="search-btn" onclick="getWeather()">Search</button>
+        </div>
+
+        <div class="main-weather" id="mainWeather">
+            <div class="weather-decorations">
+                <div class="decoration"></div>
+                <div class="decoration"></div>
+                <div class="decoration"></div>
+                <div class="decoration"></div>
+            </div>
+            
+            <div class="city-name" id="cityName"></div>
+            <div class="date" id="currentDate"></div>
+            
+            <div class="temp-display">
+                <div class="temperature" id="temperature"></div>
+                <div class="weather-icon-main" id="weatherIcon"></div>
+            </div>
+        </div>
+
+        <div class="weather-details" id="weatherDetails" style="display: none;">
+            <div class="detail-card">
+                <div class="detail-label">Feels Like</div>
+                <div class="detail-value" id="feelsLike"></div>
+            </div>
+            <div class="detail-card">
+                <div class="detail-label">Humidity</div>
+                <div class="detail-value" id="humidity"></div>
+            </div>
+            <div class="detail-card">
+                <div class="detail-label">Wind</div>
+                <div class="detail-value" id="wind"></div>
+            </div>
+            <div class="detail-card">
+                <div class="detail-label">Pressure</div>
+                <div class="detail-value" id="pressure"></div>
+            </div>
+            <div class="detail-card">
+                <div class="detail-label">Visibility</div>
+                <div class="detail-value" id="visibility"></div>
+            </div>
+            <div class="detail-card">
+                <div class="detail-label">UV Index</div>
+                <div class="detail-value" id="uvIndex"></div>
+            </div>
+        </div>
+
+        <div class="forecast-section" id="forecastSection">
+            <div class="section-title">5-Day Forecast</div>
+            <div class="forecast-grid" id="forecastGrid"></div>
+        </div>
+
+        <div class="error-message" id="errorMessage"></div>
+    </div>
+
+   <script src="script.js"></script>
+</body>
+</html>
